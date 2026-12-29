@@ -89,8 +89,8 @@ Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn
 The script needs **pandas 3.0 or later**, because it selects text columns using the `str` data type.
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Janak2710/loan-approval-prediction-ml.git
+cd loan-approval-prediction-ml
 pip install -r requirements.txt
 python problem_1.py
 ```
