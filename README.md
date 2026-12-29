@@ -103,7 +103,6 @@ Charts open one at a time. Close each window to continue.
 ├── problem_1.py              # Analysis, preprocessing and models
 ├── loan_approval_data.csv    # Dataset
 ├── requirements.txt          # Python dependencies
-├── .gitignore                # Files Git should not track
 └── README.md
 ```
 
